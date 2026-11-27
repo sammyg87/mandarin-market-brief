@@ -189,8 +189,10 @@ def headline(prices: pd.DataFrame, moves: pd.DataFrame) -> dict:
             m = moves[moves.window == w]
             tot = float(m.lbs.sum())
             h[f"total_lbs_{w}"] = round(tot)
-            ca = float(m[m.source == "California"].lbs.sum())
-            h[f"california_share_pct_{w}"] = round(ca / tot * 100, 1) if tot else None
+            h[f"import_lbs_{w}"] = round(float(m[m.source == "Import"].lbs.sum()))
+        if not (moves.source == "California").any():
+            h["note"] = ("USDA's daily movement data covers import arrivals only; California domestic "
+                         "shipments are not in this dataset, so there is no California share.")
     return h
 
 
@@ -272,7 +274,8 @@ Brief rules:
   medians per package; always say the package when you quote a price.
 - Structure (Markdown, under 350 words):
   **Bottom line** (2 sentences) · **Prices** (California vs import competition, biggest movers, vs last year)
-  · **Volume** (California share of shipments, import trend) · **What to watch next week** (2-3 bullets)
+  · **Import arrivals** (volume by origin vs last week and last year; California domestic volume is not
+  in this dataset, so don't estimate it) · **What to watch next week** (2-3 bullets)
 - If data is thin (few quotes), say so. Plain business English.
 Reply with only the brief when done."""}]
     text = ""
@@ -377,7 +380,7 @@ def main():
                      f"{fmt_money(r.get('price_last_week'))} | {fmt_pct(r['wow_pct'])} | {fmt_money(r.get('price_last_year'))} | "
                      f"{fmt_pct(r['yoy_pct'])} | {int(r['quotes_this_week'] or 0)} |")
     if not mtab.empty:
-        lines += ["", "## Shipments (lbs)", "", "| Source | Origin | This week | Last week | Last year |",
+        lines += ["", "## Import arrivals (lbs)", "", "| Source | Origin | This week | Last week | Last year |",
                   "|---|---|---:|---:|---:|"]
         for r in mtab.head(15).to_dict("records"):
             lines.append(f"| {r['source']} | {r['origin']} | {r['lbs_this_week']:,.0f} | {r['lbs_last_week']:,.0f} | "
