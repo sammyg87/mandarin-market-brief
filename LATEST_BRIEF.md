@@ -5,38 +5,39 @@ _Source: USDA AMS Market News (public data). Wholesale terminal-market prices fr
 **Mandarin Market Brief, week ending 2026-12-07**
 
 **Bottom line**
-Markets were mostly steady. California clementines still sell at a clear premium to Peru and Chile, and are up from last year. The one real weak spot is Peruvian 10 kg tangerines, which fell as import volume stayed well above last year.
+The market was mostly steady. The one clear weak spot was Peruvian tangerines sold in 10 kg cartons, which fell. California clementines held firm at a premium to imports and were well above last year. The data covers 331 quotes from 9 markets.
 
-**Prices** (wholesale medians, 331 quotes, 9 markets)
+**Prices** (wholesale median per package)
 - **Clementines, flat cartons of 10 3-lb mesh bags:**
-  - California was $45.00, up from $44.50 last week and up 18.4% on last year.
-  - Peru was $40.00, unchanged on the week and up 19.4% on last year.
-  - Chile was $37.50, up from $36.25 last week and up 10.3% on last year.
+  - California was $45.00, up 1.1% on the week and up 18.4% on last year.
+  - Peru was $40.00, flat on the week and up 19.4% on last year.
+  - Chile was $37.50, up 3.4% on the week and up 10.3% on last year.
 - **Tangerines, cartons of 10 3-lb mesh bags:**
   - California was $33.50, down 5.6% on the week and up 8.1% on last year.
   - Peru was $35.00, flat on the week and down 5.4% on last year.
   - Chile was $39.50, up 5.3% on the week and up 23.4% on last year.
 - **Biggest movers:**
-  - Peru 10 kg tangerines fell to $30.00 from $33.50 (down 10.4%).
-  - California 22 lb Satsuma fell to $32.50 from $36.00 (down 9.7%).
-  - Georgia Satsuma in flat cartons of 10 3-lb mesh bags rose to $35.95 from $31.98 (up 12.4%).
-- **Thin data:** Several quotes come from only 1–2 markets and 5 or fewer quotes. These include California tangerines in 20 lb cartons ($28.00) and California clementines in flat cartons of 15 2-lb mesh bags ($52.50). Treat them as indicative.
-- **Market tone:** Reporters described most markets as steady. Boston said Peru was lower. Detroit said California 10 kg was lower.
+  - Peru 10 kg cartons fell to $30.00, down 10.4% on the week and 9.1% on last year. Boston reporters called Peru lower.
+  - California Satsuma in 22 lb cartons fell to $32.50, down 9.7%.
+  - California Satsuma in 1/2 cartons fell to $35.00, down 7.9%.
+  - Georgia Satsuma in flat cartons of 10 3-lb mesh bags rose to $35.95, up 12.4%.
+- **Thin data:** Several quotes rest on very few reports. These include California tangerines in 20 lb cartons ($28.00, 5 quotes, 1 market) and Peru 14–16 kg containers ($28.00, 1 quote). Treat these as indicative only.
 
 **Import arrivals** (lbs)
-- **Total:** 1,464,165, down from 1,820,654 last week and up from 1,238,928 last year.
-- **Peru:** 1,124,732, down from 1,442,392 last week and up from 853,596 last year.
-- **Chile:** 168,520, up from 144,216 last week. It had none last year.
-- **Uruguay:** 106,090, down from 148,249 last week. It had none last year.
-- **Australia:** 39,204, down from 85,536 last week and from 132,000 last year.
-- **China:** 25,168, with none last week or last year.
-- **Morocco:** none, against 252,824 last year.
-- California domestic volume is not in this dataset.
+- **Total:** 1,464,165 lbs, against 1,820,654 last week and 1,238,928 last year.
+- **Peru:** 1,124,732, against 1,442,392 last week and 853,596 last year.
+- **Chile:** 168,520, against 144,216 last week. There were none last year.
+- **Uruguay:** 106,090, against 148,249 last week. There were none last year.
+- **Australia:** 39,204, against 85,536 last week and 132,000 last year.
+- **China:** 25,168. There were no arrivals from China last week or last year.
+- **Morocco:** none this week, against 252,824 last year.
+
+California domestic volume is not in this dataset.
 
 **What to watch next week**
-- Whether Peru's 10 kg tangerine price ($30.00) stabilizes or keeps falling. Peru volume is lower than last week but still above last year.
-- Whether the premium for California clementines ($45.00) over Peru ($40.00) and Chile ($37.50) holds as Chile arrivals grow.
-- Whether California tangerines in mesh bags ($33.50) keep slipping after Detroit's "lower" comment. Quotes for them are still few.
+- Whether Peru's 10 kg carton price keeps falling or steadies as arrivals ease.
+- Whether California tangerine and Satsuma prices keep slipping, or recover as reporters' "steady" tone suggests.
+- Chilean and Uruguayan arrivals. Both are new this year, and Chile's tangerine prices are rising.
 
 ## Price table (this week, top 25 by number of quotes)
 
